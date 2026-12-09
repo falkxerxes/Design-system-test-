@@ -1,0 +1,18 @@
+/* The only file that may contain raw color values. Mirrors DESIGN.md. */
+@theme {
+  --color-primary: #a29aff;
+  --color-on-primary: #000000;
+  --color-secondary: #000000;
+  --color-on-secondary: #ffffff;
+  --color-accent: #785af2;
+  --color-tint: #dedbff;
+  --color-highlight: #fff400;
+  --color-background: #f7f7f7;
+  --color-surface: #ffffff;
+  --color-on-surface: #000000;
+  --font-sans: 'Figtree Variable', sans-serif;
+  --tracking-h1: -1.4px;
+  --radius-sm: 6px;
+  --radius-card: 24px;
+  --radius-pill: 9999px;
+}
